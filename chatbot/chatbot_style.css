@@ -1,0 +1,210 @@
+/* ==========================================
+   CHATBOT HEADER
+========================================== */
+
+.chatbot-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 20px;
+    background: #ffffff;
+    border: 1px solid #e5e9f2;
+    border-radius: 14px;
+    box-shadow: 0 3px 14px rgba(16, 29, 58, 0.04);
+    transition: box-shadow 0.25s ease;
+}
+
+.chatbot-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chatbot-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #101d3a;
+    color: #ffffff;
+    font-size: 20px;
+    box-shadow: 0 3px 9px rgba(16, 29, 58, 0.15);
+    transition: transform 0.25s ease;
+}
+
+.chatbot-brand-icon:hover {
+    transform: translateY(-2px);
+}
+
+.chatbot-brand-details h2 {
+    margin: 0;
+    color: #101d3a;
+    font-size: 18px;
+    font-weight: 750;
+    letter-spacing: -0.3px;
+}
+
+.chatbot-brand-details p {
+    margin: 3px 0 0;
+    color: #718096;
+    font-size: 12px;
+}
+
+.chatbot-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4a5568;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #40c87a;
+    box-shadow: 0 0 7px rgba(64, 200, 122, 0.45);
+    animation: chatbotStatusPulse 2s ease-in-out infinite;
+}
+
+@keyframes chatbotStatusPulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.55;
+    }
+}
+
+
+/* ==========================================
+   CHATBOT CONVERSATION AREA
+========================================== */
+
+/* COMMON MESSAGE CONTAINER */
+
+div[data-testid="stChatMessage"] {
+    margin-bottom: 14px;
+}
+
+
+/* ==========================================
+   ASSISTANT MESSAGE
+========================================== */
+
+div[data-testid="stChatMessage"]:has(
+    [data-testid="stChatMessageAvatarAssistant"]
+) [data-testid="stChatMessageContent"] {
+
+    background-color: #f7f8fc !important;
+
+    border: 1px solid #e9ecf5;
+
+    border-radius: 14px;
+
+    padding: 18px 20px;
+}
+
+
+/* ASSISTANT TEXT */
+
+div[data-testid="stChatMessage"]:has(
+    [data-testid="stChatMessageAvatarAssistant"]
+) [data-testid="stChatMessageContent"] p {
+
+    color: #263653 !important;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   USER MESSAGE - DARK NAVY
+========================================== */
+
+div[data-testid="stChatMessage"]:has(
+    [data-testid="stChatMessageAvatarUser"]
+) [data-testid="stChatMessageContent"] {
+
+    background-color: #526b86  !important;
+
+    border: 1px solid #8297ad;
+
+    border-radius: 14px;
+
+    padding: 18px 20px;
+
+    box-shadow: 0 4px 12px rgba(16, 29, 58, 0.14);
+}
+
+
+/* USER MESSAGE TEXT */
+
+div[data-testid="stChatMessage"]:has(
+    [data-testid="stChatMessageAvatarUser"]
+) [data-testid="stChatMessageContent"] p {
+
+    color: #ffffff !important;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   USER AVATAR
+========================================== */
+
+[data-testid="stChatMessageAvatarUser"] {
+
+    color: #ffffff !important;
+}
+
+
+/* ==========================================
+   ASSISTANT AVATAR
+========================================== */
+
+[data-testid="stChatMessageAvatarAssistant"] {
+
+    color: #101d3a !important;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+
+    [data-testid="stChatMessageContent"] {
+
+        padding: 14px !important;
+
+        border-radius: 12px !important;
+    }
+
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    div[data-testid="stChatMessage"] {
+
+        transition: none;
+    }
+
+}

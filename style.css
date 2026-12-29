@@ -1,0 +1,1167 @@
+/* ==========================================
+   1. GLOBAL PAGE STYLING
+========================================== */
+
+.stApp {
+    background-color: #f4f6fb;
+
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ==========================================
+   2. MAIN CAPTCHA CARD
+========================================== */
+
+.st-key-captcha_card {
+
+    width: 100%;
+
+    max-width: 1250px;
+
+    margin: 45px auto;
+
+    background: #ffffff;
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 45px rgba(16, 29, 58, 0.09),
+        0 3px 10px rgba(16, 29, 58, 0.04);
+}
+
+
+/* Improve column alignment */
+
+.st-key-captcha_card [data-testid="stHorizontalBlock"] {
+
+    align-items: stretch;
+
+    gap: 0 !important;
+}
+
+
+/* ==========================================
+   3. LEFT PANEL
+========================================== */
+
+.st-key-left_panel {
+
+    background-color: #101d3a;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 35px 35px;
+
+    color: #ffffff;
+
+    padding: 42px 38px;
+
+    min-height: 610px;
+
+    height: 100%;
+
+    box-sizing: border-box;
+}
+
+
+.st-key-left_panel p,
+.st-key-left_panel h1,
+.st-key-left_panel h4,
+.st-key-left_panel strong {
+
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   4. BRANDING
+========================================== */
+
+.brand-name {
+
+    font-size: 24px;
+
+    font-weight: 750;
+
+    letter-spacing: -0.6px;
+
+    color: #ffffff;
+
+    margin-bottom: 6px;
+}
+
+
+.st-key-left_panel [data-testid="stCaptionContainer"] {
+
+    color: #aebbd3;
+
+    font-size: 10px;
+
+    letter-spacing: 1.4px;
+
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   5. BOT SHIELD STATUS
+========================================== */
+
+.shield-status {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    padding: 16px;
+
+    border-radius: 13px;
+
+    margin-top: 35px;
+}
+
+
+.shield-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 42px;
+
+    height: 42px;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border-radius: 10px;
+
+    font-size: 22px;
+}
+
+
+.shield-details {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+.shield-details strong {
+
+    display: block;
+
+    font-size: 13px;
+
+    font-weight: 650;
+}
+
+
+.shield-details small {
+
+    color: #b7c4dc;
+
+    font-size: 11px;
+}
+
+
+.active-badge {
+
+    margin-left: auto;
+
+    color: #75e5a2;
+
+    background: rgba(117, 229, 162, 0.10);
+
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    font-size: 9px;
+
+    font-weight: 750;
+
+    letter-spacing: 0.7px;
+}
+
+
+/* ==========================================
+   6. LEFT MAIN HEADING
+========================================== */
+
+.left-heading {
+
+    margin-top: 58px;
+}
+
+
+.left-heading h1 {
+
+    font-size: 32px;
+
+    font-weight: 750;
+
+    line-height: 1.25;
+
+    letter-spacing: -0.8px;
+
+    margin-bottom: 13px;
+}
+
+
+.left-heading p {
+
+    color: #b7c4dc;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    max-width: 390px;
+}
+
+
+/* ==========================================
+   7. INSTRUCTIONS
+========================================== */
+
+.instructions {
+
+    margin-top: 55px;
+}
+
+
+.instructions h4 {
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: #9eafd0;
+
+    margin-bottom: 25px;
+}
+
+
+.instruction-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-bottom: 21px;
+}
+
+
+.instruction-item span {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 34px;
+
+    height: 34px;
+
+    background: rgba(154, 156, 255, 0.12);
+
+    border: 1px solid rgba(154, 156, 255, 0.18);
+
+    border-radius: 9px;
+
+    color: #a5a7ff;
+
+    font-weight: 700;
+
+    font-size: 12px;
+}
+
+
+.instruction-item p {
+
+    color: #e0e6f2;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    margin: 0;
+}
+
+
+/* ==========================================
+   8. RIGHT PANEL
+========================================== */
+
+.st-key-right_panel {
+
+    background-color: #ffffff;
+
+    padding: 48px 45px;
+
+    min-height: 610px;
+
+    height: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   9. VERIFICATION HEADING
+========================================== */
+
+.verification-heading {
+
+    margin-bottom: 38px;
+}
+
+
+.verification-heading h2 {
+
+    color: #172554;
+
+    font-size: 29px;
+
+    font-weight: 750;
+
+    letter-spacing: -0.7px;
+
+    margin-top: 14px;
+
+    margin-bottom: 10px;
+}
+
+
+.verification-heading p {
+
+    color: #718096;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+.step-label {
+
+    display: inline-block;
+
+    color: #7779e8;
+
+    background: #f0f0ff;
+
+    padding: 7px 11px;
+
+    border-radius: 6px;
+
+    font-size: 10px;
+
+    font-weight: 750;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* ==========================================
+   10. CHALLENGE AND ANSWER LABELS
+========================================== */
+
+.challenge-label,
+.answer-label {
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    font-weight: 750;
+
+    letter-spacing: 1.5px;
+
+    margin-top: 30px;
+
+    margin-bottom: 16px;
+}
+
+
+/* ==========================================
+   11. MATHEMATICAL CHALLENGE
+========================================== */
+
+.challenge-box {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 13px;
+
+    background-color: #f5f6fc;
+
+    padding: 30px 15px;
+
+    border-radius: 15px;
+
+    border: 1px solid #e6e9f2;
+
+    margin-bottom: 18px;
+}
+
+
+.number-box,
+.question-box {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 62px;
+
+    height: 66px;
+
+    background: #ffffff;
+
+    border: 1px solid #e0e5f0;
+
+    border-radius: 11px;
+
+    color: #172554;
+
+    font-size: 25px;
+
+    font-weight: 750;
+
+    box-shadow: 0 2px 5px rgba(23, 37, 84, 0.03);
+}
+
+
+.question-box {
+
+    background: #eeeeff;
+
+    border-color: #ddddff;
+
+    color: #7779e8;
+}
+
+
+.math-operator {
+
+    color: #7779e8;
+
+    font-size: 24px;
+
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   12. NEW PROBLEM BUTTON
+========================================== */
+
+.st-key-right_panel button[kind="secondary"] {
+
+    background-color: #f4f5fb;
+
+    color: #5557a9;
+
+    border: 1px solid #e4e5f5;
+
+    border-radius: 9px;
+
+    font-size: 12px;
+
+    font-weight: 650;
+
+    transition: all 0.2s ease;
+}
+
+
+.st-key-right_panel button[kind="secondary"]:hover {
+
+    background-color: #e9eaff;
+
+    border-color: #c9caff;
+
+    color: #4547a0;
+}
+
+
+/* ==========================================
+   13. ANSWER INPUT FIELD
+========================================== */
+
+.st-key-right_panel div[data-baseweb="input"] {
+
+    background-color: #ffffff;
+
+    border: 1px solid #dce2ee;
+
+    border-radius: 10px;
+
+    min-height: 48px;
+
+    transition: all 0.2s ease;
+}
+
+
+.st-key-right_panel div[data-baseweb="input"]:focus-within {
+
+    border-color: #7779e8;
+
+    box-shadow: 0 0 0 3px rgba(119, 121, 232, 0.12);
+}
+
+
+.st-key-right_panel input {
+
+    color: #172554;
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   14. VERIFY BUTTON
+========================================== */
+
+.st-key-right_panel button[kind="primary"] {
+
+    background-color: #172554;
+
+    color: #ffffff;
+
+    border: 1px solid #172554;
+
+    border-radius: 10px;
+
+    min-height: 48px;
+
+    font-size: 14px;
+
+    font-weight: 650;
+
+    transition: all 0.2s ease;
+
+    margin-top: 8px;
+}
+
+
+.st-key-right_panel button[kind="primary"]:hover {
+
+    background-color: #273b70;
+
+    border-color: #273b70;
+
+    box-shadow: 0 4px 12px rgba(23, 37, 84, 0.18);
+}
+
+
+/* ==========================================
+   15. SECURITY MESSAGE
+========================================== */
+
+.secure-message {
+
+    text-align: center;
+
+    color: #8491a5;
+
+    font-size: 11px;
+
+    margin-top: 38px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #edf0f5;
+}
+
+
+/* ==========================================
+   16. RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+
+    .st-key-captcha_card {
+
+        margin: 20px auto;
+
+        border-radius: 16px;
+    }
+
+
+    .st-key-captcha_card [data-testid="stHorizontalBlock"] {
+
+        flex-direction: column;
+
+        gap: 0 !important;
+    }
+
+
+    .st-key-left_panel,
+    .st-key-right_panel {
+
+        padding: 28px 22px;
+
+        min-height: auto;
+
+        height: auto;
+    }
+
+
+    .left-heading {
+
+        margin-top: 35px;
+    }
+
+
+    .left-heading h1 {
+
+        font-size: 27px;
+    }
+
+
+    .instructions {
+
+        margin-top: 35px;
+    }
+
+
+    .verification-heading {
+
+        margin-bottom: 25px;
+    }
+
+
+    .verification-heading h2 {
+
+        font-size: 25px;
+    }
+
+
+    .challenge-box {
+
+        gap: 8px;
+
+        padding: 22px 8px;
+    }
+
+
+    .number-box,
+    .question-box {
+
+        width: 48px;
+
+        height: 52px;
+
+        font-size: 20px;
+    }
+
+
+    .math-operator {
+
+        font-size: 19px;
+    }
+
+
+    .secure-message {
+
+        margin-top: 25px;
+    }
+
+}
+/* ==========================================
+   SUBTLE FUTURISTIC ENHANCEMENTS
+   Original Stitch Design Preserved
+========================================== */
+
+
+/* 1. BRANDING ACCENT */
+
+.brand-name {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-name::before {
+    content: "";
+    width: 4px;
+    height: 23px;
+    border-radius: 5px;
+
+    background: linear-gradient(
+        180deg,
+        #a78bfa,
+        #60a5fa
+    );
+
+    box-shadow: 0 0 9px rgba(167, 139, 250, 0.4);
+}
+
+
+/* 2. SUBTLE LEFT PANEL LIGHTING */
+
+.st-key-left_panel {
+    background-image:
+
+        radial-gradient(
+            circle at 85% 12%,
+            rgba(119, 121, 232, 0.12),
+            transparent 32%
+        ),
+
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        auto,
+        35px 35px,
+        35px 35px;
+}
+
+
+/* 3. BOT SHIELD */
+
+.shield-status {
+    border: 1px solid rgba(255, 255, 255, 0.10);
+
+    transition: border-color 0.25s ease,
+                background 0.25s ease;
+}
+
+.shield-status:hover {
+    border-color: rgba(167, 139, 250, 0.3);
+
+    background: rgba(255, 255, 255, 0.09);
+}
+
+
+/* 4. ACTIVE STATUS INDICATOR */
+
+.active-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.active-badge::before {
+    content: "";
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #75e5a2;
+
+    box-shadow: 0 0 7px rgba(117, 229, 162, 0.7);
+
+    animation: activePulse 2.2s ease-in-out infinite;
+}
+
+@keyframes activePulse {
+    0%, 100% {
+        opacity: 1;
+        box-shadow: 0 0 5px rgba(117, 229, 162, 0.5);
+    }
+
+    50% {
+        opacity: 0.6;
+        box-shadow: 0 0 10px rgba(117, 229, 162, 0.8);
+    }
+}
+
+
+/* 5. HEADING ACCENT */
+
+.left-heading h1::after {
+    content: "";
+
+    display: block;
+
+    width: 38px;
+    height: 2px;
+
+    margin-top: 13px;
+
+    border-radius: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #a78bfa,
+        #60a5fa
+    );
+}
+
+
+/* 6. INSTRUCTION HOVER EFFECT */
+
+.instruction-item {
+    transition: background 0.25s ease,
+                transform 0.25s ease;
+}
+
+.instruction-item:hover {
+    background: rgba(255, 255, 255, 0.035);
+
+    transform: translateX(3px);
+}
+
+
+/* 7. STEP INDICATOR */
+
+.step-label {
+    border: 1px solid rgba(119, 121, 232, 0.16);
+
+    box-shadow: 0 2px 8px rgba(119, 121, 232, 0.05);
+}
+
+
+/* 8. CHALLENGE CONTAINER */
+
+.challenge-box {
+    border-color: rgba(119, 121, 232, 0.20);
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.8),
+        0 3px 12px rgba(119, 121, 232, 0.045);
+}
+
+
+/* 9. NUMBER TILES */
+
+.number-box,
+.question-box {
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
+}
+
+.number-box:hover {
+    transform: translateY(-2px);
+
+    border-color: #c5c6f5;
+
+    box-shadow: 0 4px 10px rgba(119, 121, 232, 0.10);
+}
+
+
+/* 10. QUESTION MARK TILE */
+
+.question-box {
+    box-shadow: 0 0 10px rgba(119, 121, 232, 0.08);
+}
+
+.question-box:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 13px rgba(119, 121, 232, 0.16);
+}
+
+
+/* 11. VERIFY BUTTON */
+
+.st-key-right_panel button[kind="primary"] {
+    transition: background 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
+}
+
+.st-key-right_panel button[kind="primary"]:hover {
+    transform: translateY(-1px);
+
+    box-shadow: 0 5px 14px rgba(23, 37, 84, 0.18);
+}
+
+
+/* 12. SECURITY MESSAGE */
+
+.secure-message {
+    letter-spacing: 0.2px;
+
+    transition: color 0.25s ease;
+}
+
+
+/* 13. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .active-badge::before {
+        animation: none;
+    }
+
+    .instruction-item,
+    .number-box,
+    .question-box,
+    button {
+        transition: none;
+    }
+}
+/* ==========================================
+   MICRO DETAILS - SECOND REFINEMENT
+========================================== */
+
+
+/* 1. BRANDING DETAILS */
+
+.brand-name {
+    letter-spacing: -0.4px;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.08);
+}
+
+.brand-name::before {
+    box-shadow:
+        0 0 8px rgba(167, 139, 250, 0.45),
+        0 0 16px rgba(96, 165, 250, 0.15);
+}
+
+
+/* 2. VERSION LABEL */
+
+.st-key-left_panel [data-testid="stCaptionContainer"] {
+    letter-spacing: 1.6px;
+    opacity: 0.85;
+}
+
+
+/* 3. SHIELD ICON */
+
+.shield-icon {
+    transition: transform 0.3s ease;
+}
+
+.shield-status:hover .shield-icon {
+    transform: scale(1.06);
+}
+
+
+/* 4. INSTRUCTION CONNECTING LINE */
+
+.instructions {
+    position: relative;
+}
+
+.instruction-item {
+    position: relative;
+}
+
+.instruction-item:not(:last-child)::after {
+    content: "";
+
+    position: absolute;
+
+    left: 25px;
+    top: 42px;
+
+    width: 1px;
+    height: 8px;
+
+    background: rgba(167, 139, 250, 0.25);
+}
+
+
+/* 5. INSTRUCTION NUMBER DETAIL */
+
+.instruction-item span {
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.05);
+}
+
+
+/* 6. CHALLENGE TILE HIGHLIGHT */
+
+.number-box,
+.question-box {
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.9),
+        0 2px 5px rgba(23, 37, 84, 0.035);
+}
+
+
+/* 7. QUESTION MARK ACCENT */
+
+.question-box {
+    border-color: rgba(119, 121, 232, 0.25);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, 0.8),
+        0 0 12px rgba(119, 121, 232, 0.10);
+}
+
+
+/* 8. CHALLENGE CONTAINER HOVER */
+
+.challenge-box {
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.challenge-box:hover {
+    border-color: rgba(119, 121, 232, 0.32);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, 0.8),
+        0 5px 16px rgba(119, 121, 232, 0.08);
+}
+
+
+/* 9. INPUT FIELD FOCUS */
+
+.st-key-right_panel div[data-baseweb="input"]:focus-within {
+    box-shadow:
+        0 0 0 3px rgba(119, 121, 232, 0.10),
+        0 2px 8px rgba(119, 121, 232, 0.06);
+}
+
+
+/* 10. SECURITY INDICATOR */
+
+.secure-message {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+}
+
+.secure-message::before {
+    content: "";
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #75c99a;
+
+    box-shadow: 0 0 7px rgba(117, 201, 154, 0.5);
+}
+
+
+/* 11. SMOOTH BUTTON INTERACTION */
+
+.st-key-right_panel button {
+    transition: all 0.25s ease;
+}
+
+
+/* 12. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .shield-icon,
+    .challenge-box,
+    .st-key-right_panel button {
+        transition: none;
+    }
+}
+/* ==========================================
+   APPLICATION NAVIGATION
+========================================== */
+
+.st-key-app_navigation {
+    background: #ffffff;
+    padding: 12px;
+    border: 1px solid #e5e9f2;
+    border-radius: 14px;
+    box-shadow: 0 3px 14px rgba(16, 29, 58, 0.04);
+    margin-bottom: 22px;
+}
+
+/* Navigation buttons */
+
+.st-key-app_navigation button {
+    min-height: 45px;
+    border-radius: 9px;
+    color: #ffffff;
+    border: 1px solid transparent;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(16, 29, 58, 0.10);
+    transition: all 0.2s ease;
+}
+
+.st-key-app_navigation [data-testid="stHorizontalBlock"] > div:nth-child(1) button:not(:disabled) {
+    background: #101d3a;
+}
+
+.st-key-app_navigation [data-testid="stHorizontalBlock"] > div:nth-child(2) button:not(:disabled) {
+    background: #315fc2;
+}
+
+.st-key-app_navigation [data-testid="stHorizontalBlock"] > div:nth-child(3) button:not(:disabled) {
+    background: #087e8b;
+}
+
+.st-key-app_navigation [data-testid="stHorizontalBlock"] > div:nth-child(4) button:not(:disabled) {
+    background: #15966f;
+}
+
+/* Button text */
+
+.st-key-app_navigation button p {
+    color: inherit;
+    font-weight: 700;
+}
+
+/* Hover effect */
+
+.st-key-app_navigation button:hover:not(:disabled) {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.55);
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px rgba(16, 29, 58, 0.16);
+}
+
+/* Disabled buttons */
+
+.st-key-app_navigation button:disabled {
+    background: #edf0f7;
+    color: #929db1;
+    border-color: #e1e6ef;
+    opacity: 0.75;
+    box-shadow: none;
+    cursor: not-allowed;
+}
